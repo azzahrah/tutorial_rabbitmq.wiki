@@ -1,3 +1,5 @@
+[Source](https://myupbeat.wordpress.com/2014/02/07/chaging-rabbitmq-mnesia-database-location/)
+
 Changing RabbitMQ mnesia database location
 07
 Friday
